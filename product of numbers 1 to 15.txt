@@ -1,0 +1,17 @@
+
+
+#include <stdio.h>
+
+int main() 
+{
+    int i=1,product=1,number=5;
+    while(i<=5) {
+  product=product*i;
+    i++;
+    
+}
+   printf("current number:%d, ",number);
+   printf("current product:%d",product);
+
+    return 0;
+}
